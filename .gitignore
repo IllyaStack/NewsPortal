@@ -1,0 +1,65 @@
+# Вихідні каталоги
+bin/
+obj/
+[Bb]uild/
+[Bb]uildOutput/
+[Ll]og/
+[Ll]ogs/
+ 
+# Конфігурації користувача Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+ 
+# Пакети
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+# (залишаємо packages.config, якщо використовується)
+ 
+# Тестові результати та звіти
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+ 
+# Публікація / деплой
+publish/
+App_Data/
+wwwroot/lib/
+ 
+# IDE кеші та налаштування
+*.dbmdl
+*.bak
+*.backup
+*.tmp
+*.temp
+*.log
+ 
+# Rider / JetBrains
+.idea/
+*.iml
+ 
+# Кеш nuget
+.nuget/
+.project.lock.json
+ 
+# Секрети та конфігурації
+appsettings.*.json
+secrets.json
+ 
+# Системні файли
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+ 
+# Mac / Linux
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+*.swp
